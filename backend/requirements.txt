@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+requests
+openai
+ddgs
+python-multipart
+pypdf
+python-docx
+python-dotenv
+pillow
+pytesseract
+beautifulsoup4
+openpyxl
+reportlab

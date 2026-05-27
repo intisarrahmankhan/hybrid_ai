@@ -1,0 +1,34 @@
+# Python / Backend
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/.env.local
+backend/test_image.jpg
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Flutter / Frontend
+frontend/.dart_tool/
+frontend/.flutter-plugins-dependencies
+frontend/.pub-cache/
+frontend/.pub/
+frontend/build/
+frontend/coverage/
+frontend/android/app/debug/
+frontend/android/app/profile/
+frontend/android/app/release/
+frontend/ios/Flutter/.last_build_id
+frontend/migrate_working_dir/
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS-generated files
+.DS_Store
+Thumbs.db
